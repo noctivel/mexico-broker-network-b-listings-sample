@@ -1,0 +1,204 @@
+state_code,state,property_type,listings
+01,Aguascalientes,Casa,53
+01,Aguascalientes,Terreno,42
+01,Aguascalientes,Local comercial,11
+01,Aguascalientes,Oficina,9
+01,Aguascalientes,Bodega / Nave industrial,8
+01,Aguascalientes,Departamento,7
+01,Aguascalientes,Rancho / Finca,1
+02,Baja California,Casa,100
+02,Baja California,Departamento,77
+02,Baja California,Terreno,52
+02,Baja California,Bodega / Nave industrial,28
+02,Baja California,Local comercial,20
+02,Baja California,Oficina,6
+02,Baja California,Edificio,3
+02,Baja California,Rancho / Finca,1
+03,Baja California Sur,Terreno,110
+03,Baja California Sur,Casa,79
+03,Baja California Sur,Departamento,13
+03,Baja California Sur,Rancho / Finca,2
+03,Baja California Sur,Hotel,1
+03,Baja California Sur,Local comercial,1
+04,Campeche,Casa,19
+04,Campeche,Bodega / Nave industrial,2
+04,Campeche,Departamento,2
+04,Campeche,Hotel,2
+04,Campeche,Terreno,2
+04,Campeche,Local comercial,1
+05,Coahuila,Casa,236
+05,Coahuila,Terreno,162
+05,Coahuila,Local comercial,77
+05,Coahuila,Departamento,73
+05,Coahuila,Bodega / Nave industrial,53
+05,Coahuila,Edificio,17
+05,Coahuila,Oficina,10
+05,Coahuila,Rancho / Finca,4
+06,Colima,Terreno,16
+06,Colima,Casa,12
+06,Colima,Departamento,9
+06,Colima,Bodega / Nave industrial,2
+06,Colima,Oficina,2
+07,Chiapas,Terreno,10
+07,Chiapas,Casa,7
+07,Chiapas,Bodega / Nave industrial,2
+07,Chiapas,Departamento,2
+07,Chiapas,Local comercial,2
+07,Chiapas,Edificio,1
+07,Chiapas,Hotel,1
+08,Chihuahua,Casa,10
+08,Chihuahua,Local comercial,4
+08,Chihuahua,Terreno,4
+08,Chihuahua,Bodega / Nave industrial,3
+08,Chihuahua,Departamento,3
+09,Ciudad de México,Departamento,664
+09,Ciudad de México,Casa,336
+09,Ciudad de México,Oficina,305
+09,Ciudad de México,Terreno,74
+09,Ciudad de México,Local comercial,71
+09,Ciudad de México,Edificio,65
+09,Ciudad de México,Bodega / Nave industrial,37
+09,Ciudad de México,Hotel,1
+09,Ciudad de México,Rancho / Finca,1
+10,Durango,Casa,46
+10,Durango,Terreno,30
+10,Durango,Local comercial,8
+10,Durango,Bodega / Nave industrial,5
+10,Durango,Oficina,2
+10,Durango,Rancho / Finca,2
+11,Guanajuato,Casa,140
+11,Guanajuato,Terreno,63
+11,Guanajuato,Departamento,4
+11,Guanajuato,Bodega / Nave industrial,3
+11,Guanajuato,Local comercial,3
+11,Guanajuato,Edificio,1
+11,Guanajuato,Hotel,1
+12,Guerrero,Departamento,13
+12,Guerrero,Terreno,8
+12,Guerrero,Casa,4
+12,Guerrero,Bodega / Nave industrial,2
+12,Guerrero,Edificio,1
+13,Hidalgo,Terreno,33
+13,Hidalgo,Casa,12
+13,Hidalgo,Bodega / Nave industrial,2
+13,Hidalgo,Edificio,1
+13,Hidalgo,Hotel,1
+14,Jalisco,Departamento,108
+14,Jalisco,Casa,81
+14,Jalisco,Terreno,54
+14,Jalisco,Local comercial,7
+14,Jalisco,Rancho / Finca,6
+14,Jalisco,Edificio,4
+14,Jalisco,Bodega / Nave industrial,2
+14,Jalisco,Oficina,2
+14,Jalisco,Hotel,1
+15,Estado de México,Casa,846
+15,Estado de México,Terreno,387
+15,Estado de México,Departamento,343
+15,Estado de México,Oficina,127
+15,Estado de México,Local comercial,106
+15,Estado de México,Edificio,48
+15,Estado de México,Bodega / Nave industrial,45
+15,Estado de México,Rancho / Finca,14
+15,Estado de México,Hotel,6
+16,Michoacán,Casa,92
+16,Michoacán,Terreno,63
+16,Michoacán,Departamento,32
+16,Michoacán,Edificio,12
+16,Michoacán,Oficina,7
+16,Michoacán,Bodega / Nave industrial,5
+16,Michoacán,Local comercial,5
+16,Michoacán,Hotel,4
+16,Michoacán,Rancho / Finca,1
+17,Morelos,Casa,82
+17,Morelos,Terreno,30
+17,Morelos,Departamento,8
+17,Morelos,Local comercial,4
+17,Morelos,Rancho / Finca,3
+17,Morelos,Oficina,2
+17,Morelos,Edificio,1
+18,Nayarit,Departamento,20
+18,Nayarit,Casa,14
+18,Nayarit,Terreno,10
+18,Nayarit,Local comercial,4
+18,Nayarit,Edificio,1
+18,Nayarit,Rancho / Finca,1
+19,Nuevo León,Casa,115
+19,Nuevo León,Terreno,114
+19,Nuevo León,Departamento,100
+19,Nuevo León,Local comercial,41
+19,Nuevo León,Bodega / Nave industrial,31
+19,Nuevo León,Oficina,18
+19,Nuevo León,Rancho / Finca,9
+19,Nuevo León,Edificio,5
+20,Oaxaca,Terreno,14
+20,Oaxaca,Casa,5
+20,Oaxaca,Departamento,1
+20,Oaxaca,Edificio,1
+20,Oaxaca,Local comercial,1
+21,Puebla,Casa,28
+21,Puebla,Terreno,14
+21,Puebla,Departamento,5
+21,Puebla,Bodega / Nave industrial,4
+21,Puebla,Edificio,1
+21,Puebla,Rancho / Finca,1
+22,Querétaro,Casa,292
+22,Querétaro,Terreno,116
+22,Querétaro,Departamento,95
+22,Querétaro,Local comercial,41
+22,Querétaro,Bodega / Nave industrial,20
+22,Querétaro,Oficina,15
+22,Querétaro,Edificio,6
+22,Querétaro,Rancho / Finca,3
+22,Querétaro,Hotel,2
+23,Quintana Roo,Departamento,263
+23,Quintana Roo,Casa,118
+23,Quintana Roo,Terreno,86
+23,Quintana Roo,Local comercial,10
+23,Quintana Roo,Oficina,8
+23,Quintana Roo,Hotel,7
+23,Quintana Roo,Bodega / Nave industrial,2
+23,Quintana Roo,Edificio,2
+23,Quintana Roo,Rancho / Finca,1
+24,San Luis Potosí,Casa,1
+24,San Luis Potosí,Terreno,1
+25,Sinaloa,Departamento,35
+25,Sinaloa,Terreno,11
+25,Sinaloa,Casa,8
+25,Sinaloa,Edificio,1
+25,Sinaloa,Local comercial,1
+26,Sonora,Casa,42
+26,Sonora,Terreno,11
+26,Sonora,Departamento,4
+27,Tabasco,Casa,56
+27,Tabasco,Terreno,36
+27,Tabasco,Bodega / Nave industrial,10
+27,Tabasco,Departamento,6
+27,Tabasco,Local comercial,6
+27,Tabasco,Oficina,2
+27,Tabasco,Rancho / Finca,1
+28,Tamaulipas,Departamento,5
+28,Tamaulipas,Casa,4
+28,Tamaulipas,Terreno,4
+28,Tamaulipas,Local comercial,1
+29,Tlaxcala,Terreno,6
+29,Tlaxcala,Casa,2
+29,Tlaxcala,Departamento,1
+30,Veracruz,Casa,81
+30,Veracruz,Departamento,49
+30,Veracruz,Terreno,43
+30,Veracruz,Local comercial,21
+30,Veracruz,Oficina,8
+30,Veracruz,Bodega / Nave industrial,7
+30,Veracruz,Edificio,6
+30,Veracruz,Hotel,1
+31,Yucatán,Terreno,52
+31,Yucatán,Casa,51
+31,Yucatán,Departamento,48
+31,Yucatán,Local comercial,1
+31,Yucatán,Oficina,1
+31,Yucatán,Rancho / Finca,1
+32,Zacatecas,Rancho / Finca,1
+,Not stated,Terreno,3
+,Not stated,Departamento,2
+,Not stated,Edificio,1
