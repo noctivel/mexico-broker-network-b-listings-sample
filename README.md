@@ -4,7 +4,7 @@
 
 This is not a list of current offers: it is what the website showed when it was collected.
 
-**Full dataset:** 8,128 rows, one per listing; CSV and Parquet, with README and data dictionary. [Details and purchase](https://noctivel.com/en/datos/?utm_source=github&utm_medium=dataset&utm_campaign=mexico-broker-network-b-listings-sample)
+**Full dataset:** 8,128 rows, one per listing; CSV and Parquet, with README and data dictionary. Full file: see [noctivel.com/en/datos/](https://noctivel.com/en/datos/?utm_source=github&utm_medium=dataset&utm_campaign=mexico-broker-network-b-listings-sample) or write to contacto@noctivel.com
 
 ## What is in this dataset
 
